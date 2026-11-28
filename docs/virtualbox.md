@@ -1,0 +1,3 @@
+# VirtualBox installation
+
+Check the supported host and architecture on https://www.whonix.org/wiki/Download. Install VirtualBox using the official host instructions. Download the matching Whonix appliance and verify its signature. In VirtualBox select File > Import Appliance, select the downloaded OVA, review the appliance settings and import. Check for conflicts with existing VM names and storage paths. Preserve the provided Gateway and Workstation network configuration. Start Gateway and complete Tor setup before starting Workstation. Consult https://www.whonix.org/wiki/VirtualBox for release-specific instructions. Do not attach Workstation to bridged networking or direct NAT.
