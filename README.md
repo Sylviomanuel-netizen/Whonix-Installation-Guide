@@ -1,2 +1,66 @@
-# Whonix-Installation-Guide
-BLACKARCH OPS | Independent Whonix installation guide for Linux and virtualization platforms, covering Tor, Gateway, Workstation, KVM, QEMU and network isolation.
+<h1 align="center">Whonix Installation Guide</h1>
+
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
+
+<p align="center">
+  <img alt="Whonix" src="https://img.shields.io/badge/Whonix-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="Tor" src="https://img.shields.io/badge/Tor-101015?style=for-the-badge&amp;logo=torproject&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Debian" src="https://img.shields.io/badge/Debian-101015?style=for-the-badge&amp;logo=debian&amp;logoColor=E82127">
+  <img alt="KVM" src="https://img.shields.io/badge/KVM-101015?style=for-the-badge&amp;logoColor=E82127">
+  <img alt="QEMU" src="https://img.shields.io/badge/QEMU-101015?style=for-the-badge&amp;logo=qemu&amp;logoColor=E82127">
+  <img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-101015?style=for-the-badge&amp;logo=virtualbox&amp;logoColor=E82127">
+</p>
+
+[Español](README.es.md) · [Official downloads](https://www.whonix.org/wiki/Download)
+
+Independent educational guide to Whonix, Tor networking and virtual machine isolation, with an emphasis on BlackArch and Arch Linux. This documentation release has not been newly installation-tested.
+
+## Architecture
+
+```mermaid
+flowchart LR
+ W[Workstation] --> I[Isolated network]
+ I --> G[Gateway]
+ G --> T[Tor]
+ T --> N[Internet]
+```
+
+## Choose an installation method
+
+| Platform | Method |
+| --- | --- |
+| Arch / BlackArch Linux | [KVM and QEMU](docs/blackarch-kvm.md) |
+| Supported Linux, Windows and macOS hosts | [VirtualBox](docs/virtualbox.md) |
+| Qubes OS | [Official Qubes-Whonix instructions](https://www.whonix.org/wiki/Qubes) |
+
+Check the [official system requirements](https://www.whonix.org/wiki/System_Requirements) and platform support before downloading.
+
+## Installation workflow
+
+1. Back up existing virtual machines and check host compatibility.
+2. Install the appropriate hypervisor following its host-specific instructions.
+3. Obtain official images and verify their signatures.
+4. Import both guests with the supplied network definitions.
+5. Start Gateway, complete Tor connection setup, then start Workstation.
+6. Update both guests and check connectivity from Workstation.
+
+Never connect Workstation directly to an external network. Do not replace existing VM disks or networks to resolve an import conflict.
+
+## Documentation
+
+- [Architecture and limitations](docs/architecture.md)
+- [BlackArch / Arch KVM](docs/blackarch-kvm.md)
+- [VirtualBox installation](docs/virtualbox.md)
+- [Image verification](docs/image-verification.md)
+- [Tor connectivity and maintenance](docs/tor-connectivity.md)
+- [Security policy](SECURITY.md)
+
+Whonix cannot guarantee anonymity or protect against every compromised host, account correlation or traffic analysis scenario.
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [GrapheneOS Installation](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [BlackArch Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android)
+
+Independent project; not affiliated with Whonix or the Tor Project. Upstream developers retain credit for their software. No VM images are distributed here.
