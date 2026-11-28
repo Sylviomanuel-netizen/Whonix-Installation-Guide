@@ -1,3 +1,5 @@
+![BLACKARCH OPS | Whonix Installation Guide](file_00000000fafc81f5882d84ce194dbc99.png)
+
 <h1 align="center">Whonix Installation Guide</h1>
 
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
