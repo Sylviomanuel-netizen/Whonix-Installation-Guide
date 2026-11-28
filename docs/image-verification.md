@@ -1,0 +1,3 @@
+# Image verification
+
+Obtain the release image, matching detached signature and official signing key using https://www.whonix.org/wiki/Verify_the_Whonix_images. Authenticate the signing-key fingerprint using the official key instructions and a trusted independent reference where available. On Linux, after importing the authenticated key, run `gpg --verify "image.asc" "image"` replacing both names with the actual matching files. Check signer fingerprint, signature validity, timestamp and expected release. A good signature from an untrusted key is not sufficient. Stop on any unresolved failure. Never bypass verification to fix an error.
