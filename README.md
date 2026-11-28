@@ -63,6 +63,6 @@ Whonix cannot guarantee anonymity or protect against every compromised host, acc
 
 ## BLACKARCH OPS portfolio
 
-[Main profile](https://github.com/Sylviomanuel-netizen) · [GrapheneOS Installation](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [BlackArch Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android)
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [BlackArch-OPS-Dotfiles](https://github.com/Sylviomanuel-netizen/BlackArch-OPS-Dotfiles) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.)
 
 Independent project; not affiliated with Whonix or the Tor Project. Upstream developers retain credit for their software. No VM images are distributed here.
