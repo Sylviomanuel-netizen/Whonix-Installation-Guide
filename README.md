@@ -32,7 +32,7 @@ flowchart LR
 ## Choose an installation method
 
 | Platform | Method |
-| --- | --- |
+|:---| --- |
 | Arch / BlackArch Linux | [KVM and QEMU](docs/blackarch-kvm.md) |
 | Supported Linux, Windows and macOS hosts | [VirtualBox](docs/virtualbox.md) |
 | Qubes OS | [Official Qubes-Whonix instructions](https://www.whonix.org/wiki/Qubes) |
